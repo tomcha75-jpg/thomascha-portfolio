@@ -1,5 +1,5 @@
 export interface CaseStudy {
-  id: 'cs1' | 'cs2' | 'cs3' | 'cs-rag'
+  id: 'cs1' | 'cs2' | 'cs3' | 'cs-rag' | 'cs6'
   number: string
   title: string
   domains: string[]
@@ -66,5 +66,19 @@ export const caseStudies: CaseStudy[] = [
       'Stage 2B context trimming: 14,750 → 4,832 input tokens per call (67% reduction). Four workflows migrated from premium model to Sonnet after cost audit found no quality justification.',
     roleChip: 'Director · Architect · Zero lines of code written',
     href: '/cs3',
+  },
+  {
+    id: 'cs6',
+    number: 'CS6',
+    title: 'AI Voice Capture System',
+    domains: ['Voice Capture', 'Prompt Architecture', 'Workflow Automation'],
+    problem:
+      'AI-assisted writing has a drift problem. Every session starts over. Style corrections from the previous session disappear, and the same generic habits resurface in each new draft. A style guide written from memory doesn\'t solve it — most voice characteristics are implicit, recognised in edits rather than described in advance.',
+    whatWasBuilt:
+      'A closed-loop voice capture system with four components: a pre-draft context filter (reads the active exchange to identify topic, addressee profile, and conversational situation, then filters the style ledger for matched signals); a three-agent adversarial review (Primary Drafter, Logic Auditor, and an Adversarial Reviewer whose persona shifts by topic type); style signal extraction from edits (reads user changes and extracts the underlying rule, tagged across three dimensions); and a tag-based style ledger with tiered promotion thresholds, phase-out logic, and a separate analogy repertoire.',
+    proofPoint:
+      '62+ logged sessions. 75+ signals in the ledger. 20+ promoted to adopted status. 3 phased out, including one flagged as an AI tell and removed from use.',
+    roleChip: 'Director · Architect · Zero code written',
+    href: '/cs6',
   },
 ]
