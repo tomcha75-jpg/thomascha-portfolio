@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: '%s — Thomas Cha',
   },
   description:
-    'AI implementation portfolio: four case studies in AI-directed systems — SEO content production, job fit evaluation, a full-stack Ontario teacher app, and a file-based knowledge architecture. No code written.',
+    'AI implementation portfolio: six case studies in AI-directed systems — SEO content production, job fit evaluation, a full-stack Ontario teacher app, a file-based RAG architecture, a custom AI workflow tool, and a voice capture system. No code written.',
   metadataBase: new URL('https://thomascha.com'),
   alternates: {
     canonical: '/',
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Thomas Cha — AI Implementation',
-    description: 'Four case studies in AI-directed systems. No code written.',
+    description: 'Six case studies in AI-directed systems. No code written.',
     images: ['/og-default.jpg'],
   },
 }

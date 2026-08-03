@@ -1,5 +1,5 @@
 export interface CaseStudy {
-  id: 'cs1' | 'cs2' | 'cs3' | 'cs-rag' | 'cs6'
+  id: 'cs1' | 'cs2' | 'cs3' | 'cs-rag' | 'cs5' | 'cs6'
   number: string
   title: string
   domains: string[]
@@ -66,6 +66,20 @@ export const caseStudies: CaseStudy[] = [
       'Stage 2B context trimming: 14,750 → 4,832 input tokens per call (67% reduction). Four workflows migrated from premium model to Sonnet after cost audit found no quality justification.',
     roleChip: 'Director · Architect · Zero lines of code written',
     href: '/cs3',
+  },
+  {
+    id: 'cs5',
+    number: 'CS5',
+    title: 'AI Workflow Supervisor',
+    domains: ['Internal Tooling', 'Workflow Design', 'AI-Directed Development'],
+    problem:
+      'Running 6–8 concurrent Claude Code sessions in a standard terminal is management-by-memory. No visual status when a session finishes, no project organisation, no persistence between restarts, and no way to see at a glance what is running and what needs attention.',
+    whatWasBuilt:
+      'A native macOS desktop app built entirely through directed AI development: session status detection using a timing-string pattern match in PTY output (an orange dot appears when Claude finishes — a feature that exists in no other terminal tool), session persistence across restarts, a project navigator with live session grouping, a file browser, and full keyboard navigation. ~2,300 lines of code across 11 modules. Zero lines written by Thomas.',
+    proofPoint:
+      'The status indicator detects completion by matching Claude\'s timing string in PTY output — a pattern no existing terminal surfaces. ~2,300 lines of custom code across 11 modules, directed and delivered without writing a line of code.',
+    roleChip: 'Director · Architect · Zero code written',
+    href: '/cs5',
   },
   {
     id: 'cs6',

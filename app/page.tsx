@@ -7,14 +7,14 @@ import { caseStudies } from '@/lib/caseStudies'
 export const metadata: Metadata = {
   title: 'Thomas Cha — AI Implementation',
   description:
-    'AI implementation portfolio: four case studies in AI-directed systems — SEO content production, job fit evaluation, a full-stack Ontario teacher app, and a file-based knowledge architecture. No code written.',
+    'AI implementation portfolio: six case studies in AI-directed systems — SEO content production, job fit evaluation, a full-stack Ontario teacher app, a file-based RAG architecture, a custom AI workflow tool, and a voice capture system. No code written.',
   alternates: {
     canonical: 'https://thomascha.com',
   },
   openGraph: {
     title: 'Thomas Cha — AI Implementation',
     description:
-      'AI implementation portfolio: four case studies in AI-directed systems — SEO content production, job fit evaluation, a full-stack Ontario teacher app, and a file-based knowledge architecture. No code written.',
+      'AI implementation portfolio: six case studies in AI-directed systems — SEO content production, job fit evaluation, a full-stack Ontario teacher app, a file-based RAG architecture, a custom AI workflow tool, and a voice capture system. No code written.',
     url: 'https://thomascha.com',
     type: 'website',
   },
@@ -65,17 +65,18 @@ export default function HomePage() {
           </h1>
 
           <p className="text-lg font-medium text-zinc-600 mb-5">
-            Four case studies. Real systems. No computer science degree.
+            Six case studies. Real systems. No computer science degree.
           </p>
 
           <p className="text-base text-zinc-500 leading-relaxed max-w-2xl mb-10">
             Every system here was built by defining the problem precisely, directing AI through a
             documented methodology, and evaluating the output against a measurable standard. The AI
             wrote the code. Thomas, an AI director, made every product and architectural decision.
-            The four case studies span: an SEO content production system, a job fit evaluation
-            system built on occupational psychology research, a full-stack lesson planning app for
-            Ontario teachers, and a file-based knowledge architecture running across eight active
-            projects without a database.
+            The six case studies span: an SEO content production system, a job fit evaluation system
+            built on occupational psychology research, a full-stack lesson planning app for Ontario
+            teachers, a file-based knowledge architecture running across eight active projects, a
+            custom AI workflow tool built for managing concurrent AI sessions, and a voice capture
+            system that learns writing style from edit behaviour.
           </p>
 
           <a
@@ -170,13 +171,13 @@ export default function HomePage() {
               id="methodology-heading"
               className="text-2xl md:text-3xl font-bold text-zinc-900 mb-6"
             >
-              One methodology. Four domains.
+              One methodology. Six domains.
             </h2>
 
             <p className="text-base text-zinc-600 leading-relaxed max-w-2xl mb-10">
               Every system here was built the same way: a research phase first, then encoding those
               constraints into a prompt or architecture, then deployment against real data and
-              iterative refinement. Four case studies across four domains. The research phase
+              iterative refinement. Six case studies across six domains. The research phase
               changes. The framework doesn&apos;t. That&apos;s what makes this transferable, and
               that&apos;s what makes it worth hiring.
             </p>

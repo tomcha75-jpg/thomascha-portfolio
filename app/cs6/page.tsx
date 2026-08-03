@@ -130,7 +130,7 @@ const archDecisions = [
 ]
 
 export default function CS6Page() {
-  const csRag = caseStudies.find((cs) => cs.id === 'cs-rag')!
+  const cs5 = caseStudies.find((cs) => cs.id === 'cs5')!
 
   return (
     <>
@@ -379,13 +379,13 @@ export default function CS6Page() {
           className="max-w-5xl mx-auto px-6 border-t border-zinc-200 pt-8 mt-4 mb-12 flex flex-wrap items-center justify-between gap-4"
         >
           <Link
-            href={csRag.href}
+            href={cs5.href}
             className="group py-3 flex flex-col focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded"
-            aria-label={`Previous case study: ${csRag.title}`}
+            aria-label={`Previous case study: ${cs5.title}`}
           >
             <span className="text-xs uppercase tracking-widest text-zinc-400 mb-1">Previous</span>
             <span className="text-sm font-medium text-zinc-700 group-hover:text-blue-600 transition-colors duration-200">
-              ← {csRag.number}
+              ← {cs5.number}
             </span>
           </Link>
           {/* CS6 is the last case study — no Next link */}
