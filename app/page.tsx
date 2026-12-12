@@ -191,6 +191,82 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+
+        {/* ── Builds It Before It Ships ── */}
+        <section
+          aria-labelledby="builds-heading"
+          className="max-w-5xl mx-auto px-6 py-20 md:py-28"
+        >
+          <h2
+            id="builds-heading"
+            className="text-2xl md:text-3xl font-bold text-zinc-900 mb-6"
+          >
+            He builds it before it ships.
+          </h2>
+
+          <p className="text-base text-zinc-600 leading-relaxed max-w-2xl mb-10">
+            When a tool hits a limit, he doesn&apos;t wait for the next release. He builds the fix.
+          </p>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+            <Link
+              href="/cs5"
+              className="group flex flex-col bg-white border border-zinc-200 rounded-xl p-6 hover:shadow-md hover:border-zinc-300 transition-[box-shadow,border-color] duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+            >
+              <h3 className="text-lg font-bold text-zinc-900 mb-3 group-hover:text-blue-600 transition-colors duration-200">
+                MTS (Multi-Terminal Supervisor)
+              </h3>
+              <p className="text-[15px] leading-relaxed text-zinc-600 mb-4">
+                Anthropic&apos;s Claude desktop app wouldn&apos;t run on his Mac. So he built his
+                own: one app that holds every Claude Code session, with a file browser and viewer
+                beside them. A dozen terminal windows became one.
+              </p>
+              <div className="mt-auto pt-4 border-t border-zinc-100">
+                <span className="text-sm font-medium text-zinc-700 group-hover:text-blue-600 transition-colors duration-200">
+                  Read the case study →
+                </span>
+              </div>
+            </Link>
+
+            <div className="flex flex-col bg-white border border-zinc-200 rounded-xl p-6">
+              <h3 className="text-lg font-bold text-zinc-900 mb-3">Handoff and continuation</h3>
+              <p className="text-[15px] leading-relaxed text-zinc-600">
+                Before Claude Code had projects, he ran each topic from one root session that
+                spawned and directed sub-agents. When the context grew too large, it wrote a
+                handoff document and cleared. A fresh session picked up from the handoff. Claude
+                Code projects now work the same way.
+              </p>
+            </div>
+
+            <div className="flex flex-col bg-white border border-zinc-200 rounded-xl p-6">
+              <h3 className="text-lg font-bold text-zinc-900 mb-3">
+                A chief of staff for AI agents
+              </h3>
+              <p className="text-[15px] leading-relaxed text-zinc-600">
+                One main contact instead of a dozen open sessions. The chief of staff handles small
+                jobs itself and sends bigger ones to stripped-down agents built to save context.
+                Each lean agent starts with 77% less context than a standard one. Major projects go
+                to a general manager that runs its own workers and reports back. Organized like a
+                company.
+              </p>
+            </div>
+
+            <div className="flex flex-col bg-white border border-zinc-200 rounded-xl p-6">
+              <h3 className="text-lg font-bold text-zinc-900 mb-3">Listener sessions</h3>
+              <p className="text-[15px] leading-relaxed text-zinc-600">
+                App updates kept cutting the link between his phone and his desktop sessions. He
+                rebuilt MTS around listener sessions that stay open on a Mac that never sleeps. He
+                starts a conversation on his phone and finishes it at his desk. It was running
+                before Anthropic released Claude Duet.
+              </p>
+            </div>
+          </div>
+
+          <p className="text-base font-medium text-zinc-700 max-w-2xl">
+            Same method every time: find the friction, research what exists, build what&apos;s
+            missing.
+          </p>
+        </section>
       </main>
 
       <Footer />
